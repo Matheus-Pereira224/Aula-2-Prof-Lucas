@@ -1,0 +1,1 @@
+Na aula de hoje aprendemos um pouco sobre JavaScript (Operadores logicos, relacionados e aritmeticos)
